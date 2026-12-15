@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use or share this, please credit Praxy and link to this repository."
+title: "Awesome job search resources"
+abstract: "A curated, link-checked list of free CV, interview and job-search resources by country."
+authors:
+  - name: "Praxy"
+    website: "https://praxy.me"
+license: CC-BY-4.0
+repository-code: "https://github.com/om-praxy/awesome-job-search-resources"
+date-released: "2026-12-15"
+keywords:
+  - "awesome"
+  - "awesome-list"
+  - "job-search"
+  - "resume"
+  - "cv"
+  - "interview-preparation"
+  - "career"
+  - "career-resources"
+  - "india"
+  - "remote-jobs"
